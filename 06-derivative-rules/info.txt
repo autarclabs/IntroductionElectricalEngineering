@@ -1,0 +1,9 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     6
+Title:     Product, Quotient and Chain Rule
+YouTube:   not published yet
+Worksheet: 06-derivative-rules-worksheet.pdf
+Cheat sheet: 06-derivative-rules-cheatsheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.
