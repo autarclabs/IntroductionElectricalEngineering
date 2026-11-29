@@ -1,0 +1,8 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     5
+Title:     What a Derivative Really Tells You
+YouTube:   https://youtu.be/Qk5bqjFtH4A
+Worksheet: 05-derivative-meaning-worksheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.

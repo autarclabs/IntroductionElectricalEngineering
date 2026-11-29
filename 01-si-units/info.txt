@@ -1,0 +1,8 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     1
+Title:     SI Units, Prefixes and Powers of Ten
+YouTube:   https://youtu.be/LdsrskmKQKA
+Worksheet: 01-si-units-worksheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.

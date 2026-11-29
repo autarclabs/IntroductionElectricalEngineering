@@ -1,0 +1,8 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     2
+Title:     Derived Units and the Unit Check
+YouTube:   https://youtu.be/9orYQagtbb8
+Worksheet: 02-unit-check-worksheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.
