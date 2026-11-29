@@ -1,8 +1,42 @@
-# Introduction to Electrical Engineering: Worksheets and cheat sheets
+# Introduction to Electrical Engineering
 
-Worksheets with step-by-step solutions for the AUTARC LABS video course. Some videos also have a cheat sheet with the rules and formulas of a topic. One folder per video; `info.txt` in each folder names the matching video.
+Worksheets and cheat sheets for the AUTARC LABS video course: the first year of electrical engineering, one step at a time, from units to three-phase power. Made for first-year students and apprentices.
 
-[YouTube playlist](https://www.youtube.com/playlist?list=PLKRMZFpebCZI)
+▶ **[Watch the course on YouTube](https://www.youtube.com/playlist?list=PLKRMZFpebCZI)**. New videos are added step by step.
+
+## How to use this material
+
+1. Watch the video.
+2. Open the worksheet and try the tasks yourself.
+3. Compare with the step-by-step solutions at the end of the PDF.
+4. Keep the cheat sheet next to you when you practise.
+
+There are 93 worksheets, one per video, and 14 cheat sheets. Each folder belongs to one video; its `info.txt` names it.
+
+## Cheat sheets
+
+Rules and formulas at a glance, one or two pages each.
+
+| Cheat sheet | Contents | Video |
+|-------------|----------|-------|
+| [Units and prefixes](02-unit-check/02-unit-check-cheatsheet.pdf) | Base units, derived units and the unit check | 2 |
+| [Differentiation rules](06-derivative-rules/06-derivative-rules-cheatsheet.pdf) | Which rule, how it works, and how to check the result | 6 |
+| [Integration rules](08-integration-techniques/08-integration-techniques-cheatsheet.pdf) | Antiderivatives, substitution, integration by parts and the integrals of electrical engineering | 8 |
+| [Electrostatics formula sheet](27-capacitance/27-capacitance-cheatsheet.pdf) | Force, field, flux, potential and capacitance (videos 18 to 27) | 27 |
+| [DC circuit basics](40-mixed-networks/40-mixed-networks-cheatsheet.pdf) | Resistance, Ohm's law, Kirchhoff, series, parallel and real sources (videos 31 to 41) | 40 |
+| [Charging and discharging](45-capacitor-discharging/45-capacitor-discharging-cheatsheet.pdf) | RC and RL circuits at a DC step (videos 44, 45 and 63) | 45 |
+| [Network analysis methods](52-superposition/52-superposition-cheatsheet.pdf) | Which method to use, and how each one works (videos 47 to 53) | 52 |
+| [Magnetism formula sheet](66-magnetic-circuit/66-magnetic-circuit-cheatsheet.pdf) | Field, force, induction, inductance and the magnetic circuit (videos 55 to 66) | 66 |
+| [Maxwell's equations](69-maxwell-full/69-maxwell-full-cheatsheet.pdf) | The four equations in integral and differential form | 69 |
+| [Complex numbers](71-complex-numbers/71-complex-numbers-cheatsheet.pdf) | The toolbox for AC calculations | 71 |
+| [AC basics with R, C and L](74-inductor-in-ac/74-inductor-in-ac-cheatsheet.pdf) | Sine quantities, phasors and the three basic parts (videos 70 to 74) | 74 |
+| [Resonance and quality factor](77-quality-factor/77-quality-factor-cheatsheet.pdf) | Series and parallel resonant circuits (videos 75 to 77) | 77 |
+| [Filters, decibels and Bode plots](85-bode-plots/85-bode-plots-cheatsheet.pdf) | First-order RC and RL filters (videos 79 to 85) | 85 |
+| [Three-phase formulas](91-three-phase-relations/91-three-phase-relations-cheatsheet.pdf) | Star, delta and power (videos 88 to 93) | 91 |
+
+## All videos and worksheets
+
+### Part 1: Foundations (videos 01 to 08)
 
 | No. | Video | Worksheet | Cheat sheet | YouTube |
 |-----|-------|-----------|-------------|---------|
@@ -12,8 +46,13 @@ Worksheets with step-by-step solutions for the AUTARC LABS video course. Some vi
 | 4 | Work, Energy and Power | [PDF](04-energy-work-power/04-energy-work-power-worksheet.pdf) |  | [Watch](https://youtu.be/-GXFOVV59no) |
 | 5 | What a Derivative Really Tells You | [PDF](05-derivative-meaning/05-derivative-meaning-worksheet.pdf) |  | [Watch](https://youtu.be/Qk5bqjFtH4A) |
 | 6 | Product, Quotient and Chain Rule | [PDF](06-derivative-rules/06-derivative-rules-worksheet.pdf) | [PDF](06-derivative-rules/06-derivative-rules-cheatsheet.pdf) | [Watch](https://youtu.be/c_I3gEAPCR0) |
-| 7 | The Integral as a Sum of Tiny Pieces | [PDF](07-integral-meaning/07-integral-meaning-worksheet.pdf) |  | not published yet |
-| 8 | Substitution, Integration by Parts and Areas | [PDF](08-integration-techniques/08-integration-techniques-worksheet.pdf) | [PDF](08-integration-techniques/08-integration-techniques-cheatsheet.pdf) | not published yet |
+| 7 | The Integral as a Sum of Tiny Pieces | [PDF](07-integral-meaning/07-integral-meaning-worksheet.pdf) |  | [Watch](https://youtu.be/cyWsYQ6szuI) |
+| 8 | Substitution, Integration by Parts and Areas | [PDF](08-integration-techniques/08-integration-techniques-worksheet.pdf) | [PDF](08-integration-techniques/08-integration-techniques-cheatsheet.pdf) | [Watch](https://youtu.be/x8v_8mzsBrc) |
+
+### Part 2: Charge and potential (videos 09 to 17)
+
+| No. | Video | Worksheet | Cheat sheet | YouTube |
+|-----|-------|-----------|-------------|---------|
 | 9 | Inside the Atom | [PDF](09-atom-model/09-atom-model-worksheet.pdf) |  | not published yet |
 | 10 | Electric Charge | [PDF](10-electric-charge/10-electric-charge-worksheet.pdf) |  | not published yet |
 | 11 | Electric Potential | [PDF](11-potential/11-potential-worksheet.pdf) |  | not published yet |
@@ -23,6 +62,11 @@ Worksheets with step-by-step solutions for the AUTARC LABS video course. Some vi
 | 15 | Electric Current | [PDF](15-current/15-current-worksheet.pdf) |  | not published yet |
 | 16 | Current Density | [PDF](16-current-and-charge-density/16-current-and-charge-density-worksheet.pdf) |  | not published yet |
 | 17 | Ion Current and Mass Flow | [PDF](17-ion-and-mass-flow/17-ion-and-mass-flow-worksheet.pdf) |  | not published yet |
+
+### Part 3: Electrostatics (videos 18 to 28)
+
+| No. | Video | Worksheet | Cheat sheet | YouTube |
+|-----|-------|-----------|-------------|---------|
 | 18 | The Electric Field | [PDF](18-electric-field/18-electric-field-worksheet.pdf) |  | not published yet |
 | 19 | Coulomb's Law | [PDF](19-coulomb-force/19-coulomb-force-worksheet.pdf) |  | not published yet |
 | 20 | Charge Distributions | [PDF](20-charge-distributions/20-charge-distributions-worksheet.pdf) |  | not published yet |
@@ -34,6 +78,11 @@ Worksheets with step-by-step solutions for the AUTARC LABS video course. Some vi
 | 26 | Potential in the Field | [PDF](26-potential-in-the-field/26-potential-in-the-field-worksheet.pdf) |  | not published yet |
 | 27 | Capacitance | [PDF](27-capacitance/27-capacitance-worksheet.pdf) | [PDF](27-capacitance/27-capacitance-cheatsheet.pdf) | not published yet |
 | 28 | Induction and Polarisation | [PDF](28-induction-and-polarisation/28-induction-and-polarisation-worksheet.pdf) |  | not published yet |
+
+### Part 4: DC circuits (videos 29 to 46)
+
+| No. | Video | Worksheet | Cheat sheet | YouTube |
+|-----|-------|-----------|-------------|---------|
 | 29 | The Galvanic Cell | [PDF](29-galvanic-cell/29-galvanic-cell-worksheet.pdf) |  | not published yet |
 | 30 | Voltage and Current Sources | [PDF](30-voltage-and-current-sources/30-voltage-and-current-sources-worksheet.pdf) |  | not published yet |
 | 31 | Ohm's Law | [PDF](31-ohms-law/31-ohms-law-worksheet.pdf) |  | not published yet |
@@ -52,6 +101,11 @@ Worksheets with step-by-step solutions for the AUTARC LABS video course. Some vi
 | 44 | Charging a Capacitor | [PDF](44-capacitor-charging/44-capacitor-charging-worksheet.pdf) |  | not published yet |
 | 45 | Discharging a Capacitor | [PDF](45-capacitor-discharging/45-capacitor-discharging-worksheet.pdf) | [PDF](45-capacitor-discharging/45-capacitor-discharging-cheatsheet.pdf) | not published yet |
 | 46 | Capacitors in Series and in Parallel | [PDF](46-capacitors-series-parallel/46-capacitors-series-parallel-worksheet.pdf) |  | not published yet |
+
+### Part 5: Network analysis (videos 47 to 54)
+
+| No. | Video | Worksheet | Cheat sheet | YouTube |
+|-----|-------|-----------|-------------|---------|
 | 47 | The Two-Terminal Method: Thevenin and Norton | [PDF](47-two-terminal-equivalent/47-two-terminal-equivalent-worksheet.pdf) |  | not published yet |
 | 48 | How Many Equations Does a Network Need? | [PDF](48-mesh-and-node-rules/48-mesh-and-node-rules-worksheet.pdf) |  | not published yet |
 | 49 | The Branch-Current Method | [PDF](49-branch-current-method/49-branch-current-method-worksheet.pdf) |  | not published yet |
@@ -60,6 +114,11 @@ Worksheets with step-by-step solutions for the AUTARC LABS video course. Some vi
 | 52 | Superposition: One Source at a Time | [PDF](52-superposition/52-superposition-worksheet.pdf) | [PDF](52-superposition/52-superposition-cheatsheet.pdf) | not published yet |
 | 53 | Star-Delta Transformation | [PDF](53-star-delta/53-star-delta-worksheet.pdf) |  | not published yet |
 | 54 | The Infinite Ladder Network | [PDF](54-infinite-ladder/54-infinite-ladder-worksheet.pdf) |  | not published yet |
+
+### Part 6: Magnetic fields (videos 55 to 69)
+
+| No. | Video | Worksheet | Cheat sheet | YouTube |
+|-----|-------|-----------|-------------|---------|
 | 55 | The Magnetic Field of a Current-Carrying Wire | [PDF](55-field-of-a-wire/55-field-of-a-wire-worksheet.pdf) |  | not published yet |
 | 56 | The Magnetic Field of a Loop and a Coil | [PDF](56-field-of-a-loop/56-field-of-a-loop-worksheet.pdf) |  | not published yet |
 | 57 | The Cross Product | [PDF](57-cross-product/57-cross-product-worksheet.pdf) |  | not published yet |
@@ -75,6 +134,11 @@ Worksheets with step-by-step solutions for the AUTARC LABS video course. Some vi
 | 67 | Maxwell’s Equations for Static Fields | [PDF](67-maxwell-static/67-maxwell-static-worksheet.pdf) |  | not published yet |
 | 68 | The Curl of a Vector Field | [PDF](68-curl/68-curl-worksheet.pdf) |  | not published yet |
 | 69 | Maxwell’s Equations in Matter and in Time | [PDF](69-maxwell-full/69-maxwell-full-worksheet.pdf) | [PDF](69-maxwell-full/69-maxwell-full-cheatsheet.pdf) | not published yet |
+
+### Part 7: AC circuits (videos 70 to 77)
+
+| No. | Video | Worksheet | Cheat sheet | YouTube |
+|-----|-------|-----------|-------------|---------|
 | 70 | Describing an AC Voltage | [PDF](70-ac-quantities/70-ac-quantities-worksheet.pdf) |  | not published yet |
 | 71 | Complex Numbers for AC | [PDF](71-complex-numbers/71-complex-numbers-worksheet.pdf) | [PDF](71-complex-numbers/71-complex-numbers-cheatsheet.pdf) | not published yet |
 | 72 | Phasors | [PDF](72-phasors/72-phasors-worksheet.pdf) |  | not published yet |
@@ -83,6 +147,11 @@ Worksheets with step-by-step solutions for the AUTARC LABS video course. Some vi
 | 75 | The parallel resonant circuit | [PDF](75-parallel-resonance/75-parallel-resonance-worksheet.pdf) |  | not published yet |
 | 76 | The series resonant circuit | [PDF](76-series-resonance/76-series-resonance-worksheet.pdf) |  | not published yet |
 | 77 | The quality factor of a resonant circuit | [PDF](77-quality-factor/77-quality-factor-worksheet.pdf) | [PDF](77-quality-factor/77-quality-factor-cheatsheet.pdf) | not published yet |
+
+### Part 8: Filters (videos 78 to 87)
+
+| No. | Video | Worksheet | Cheat sheet | YouTube |
+|-----|-------|-----------|-------------|---------|
 | 78 | The RC series circuit and AC power | [PDF](78-rc-series/78-rc-series-worksheet.pdf) |  | not published yet |
 | 79 | The RC high-pass filter | [PDF](79-rc-high-pass/79-rc-high-pass-worksheet.pdf) |  | not published yet |
 | 80 | The RC low-pass filter | [PDF](80-rc-low-pass/80-rc-low-pass-worksheet.pdf) |  | not published yet |
@@ -93,9 +162,18 @@ Worksheets with step-by-step solutions for the AUTARC LABS video course. Some vi
 | 85 | Bode plots | [PDF](85-bode-plots/85-bode-plots-worksheet.pdf) | [PDF](85-bode-plots/85-bode-plots-cheatsheet.pdf) | not published yet |
 | 86 | Locus plots | [PDF](86-locus-plots/86-locus-plots-worksheet.pdf) |  | not published yet |
 | 87 | Higher-order filters | [PDF](87-higher-order-filters/87-higher-order-filters-worksheet.pdf) |  | not published yet |
+
+### Part 9: Three-phase power (videos 88 to 93)
+
+| No. | Video | Worksheet | Cheat sheet | YouTube |
+|-----|-------|-----------|-------------|---------|
 | 88 | Generating AC and three-phase power | [PDF](88-generating-three-phase/88-generating-three-phase-worksheet.pdf) |  | not published yet |
 | 89 | Delta connection, balanced load | [PDF](89-delta-balanced/89-delta-balanced-worksheet.pdf) |  | not published yet |
 | 90 | Star connection, balanced load | [PDF](90-star-balanced/90-star-balanced-worksheet.pdf) |  | not published yet |
 | 91 | Line and phase quantities in three-phase systems | [PDF](91-three-phase-relations/91-three-phase-relations-worksheet.pdf) | [PDF](91-three-phase-relations/91-three-phase-relations-cheatsheet.pdf) | not published yet |
 | 92 | Delta connection, unbalanced load | [PDF](92-delta-unbalanced/92-delta-unbalanced-worksheet.pdf) |  | not published yet |
 | 93 | Star connection, unbalanced load and the broken neutral | [PDF](93-star-unbalanced/93-star-unbalanced-worksheet.pdf) |  | not published yet |
+
+## Found a mistake?
+
+Please open an issue and name the video number and the task.
