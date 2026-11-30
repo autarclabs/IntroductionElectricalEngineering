@@ -53,7 +53,7 @@ Rules and formulas at a glance, one or two pages each.
 
 | No. | Video | Worksheet | Cheat sheet | YouTube |
 |-----|-------|-----------|-------------|---------|
-| 9 | Inside the Atom | [PDF](09-atom-model/09-atom-model-worksheet.pdf) |  | not published yet |
+| 9 | Inside the Atom | [PDF](09-atom-model/09-atom-model-worksheet.pdf) |  | [Watch](https://youtu.be/neO16yea_Hk) |
 | 10 | Electric Charge | [PDF](10-electric-charge/10-electric-charge-worksheet.pdf) |  | not published yet |
 | 11 | Electric Potential | [PDF](11-potential/11-potential-worksheet.pdf) |  | not published yet |
 | 12 | Electrical Energy and Power | [PDF](12-energy-and-power/12-energy-and-power-worksheet.pdf) |  | not published yet |
