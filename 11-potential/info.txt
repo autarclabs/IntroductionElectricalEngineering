@@ -1,0 +1,8 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     11
+Title:     Electric Potential
+YouTube:   https://youtu.be/LD355Nc7q7o
+Worksheet: 11-potential-worksheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.
