@@ -56,7 +56,7 @@ Rules and formulas at a glance, one or two pages each.
 | 9 | Inside the Atom | [PDF](09-atom-model/09-atom-model-worksheet.pdf) |  | [Watch](https://youtu.be/neO16yea_Hk) |
 | 10 | Electric Charge | [PDF](10-electric-charge/10-electric-charge-worksheet.pdf) |  | [Watch](https://youtu.be/9rDUZqP9t48) |
 | 11 | Electric Potential | [PDF](11-potential/11-potential-worksheet.pdf) |  | [Watch](https://youtu.be/LD355Nc7q7o) |
-| 12 | Electrical Energy and Power | [PDF](12-energy-and-power/12-energy-and-power-worksheet.pdf) |  | not published yet |
+| 12 | Electrical Energy and Power | [PDF](12-energy-and-power/12-energy-and-power-worksheet.pdf) |  | [Watch](https://youtu.be/uPNH-LaW-pI) |
 | 13 | Efficiency | [PDF](13-efficiency/13-efficiency-worksheet.pdf) |  | not published yet |
 | 14 | Voltage | [PDF](14-voltage/14-voltage-worksheet.pdf) |  | not published yet |
 | 15 | Electric Current | [PDF](15-current/15-current-worksheet.pdf) |  | not published yet |
