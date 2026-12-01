@@ -67,7 +67,7 @@ Rules and formulas at a glance, one or two pages each.
 
 | No. | Video | Worksheet | Cheat sheet | YouTube |
 |-----|-------|-----------|-------------|---------|
-| 18 | The Electric Field | [PDF](18-electric-field/18-electric-field-worksheet.pdf) |  | not published yet |
+| 18 | The Electric Field | [PDF](18-electric-field/18-electric-field-worksheet.pdf) |  | [Watch](https://youtu.be/lT_JgOMImOo) |
 | 19 | Coulomb's Law | [PDF](19-coulomb-force/19-coulomb-force-worksheet.pdf) |  | not published yet |
 | 20 | Charge Distributions | [PDF](20-charge-distributions/20-charge-distributions-worksheet.pdf) |  | not published yet |
 | 21 | Integrals in Round Coordinates | [PDF](21-volume-integrals/21-volume-integrals-worksheet.pdf) |  | not published yet |
