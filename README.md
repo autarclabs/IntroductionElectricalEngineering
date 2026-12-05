@@ -68,16 +68,16 @@ Rules and formulas at a glance, one or two pages each.
 | No. | Video | Worksheet | Cheat sheet | YouTube |
 |-----|-------|-----------|-------------|---------|
 | 18 | The Electric Field | [PDF](18-electric-field/18-electric-field-worksheet.pdf) |  | [Watch](https://youtu.be/lT_JgOMImOo) |
-| 19 | Coulomb's Law | [PDF](19-coulomb-force/19-coulomb-force-worksheet.pdf) |  | not published yet |
-| 20 | Charge Distributions | [PDF](20-charge-distributions/20-charge-distributions-worksheet.pdf) |  | not published yet |
-| 21 | Integrals in Round Coordinates | [PDF](21-volume-integrals/21-volume-integrals-worksheet.pdf) |  | not published yet |
-| 22 | Fields of Point and Line Charges | [PDF](22-field-of-point-and-line-charge/22-field-of-point-and-line-charge-worksheet.pdf) |  | not published yet |
-| 23 | Electric Flux and Gauss's Law | [PDF](23-flux-and-gauss-law/23-flux-and-gauss-law-worksheet.pdf) |  | not published yet |
-| 24 | Gauss's Law at Work | [PDF](24-gauss-law-applications/24-gauss-law-applications-worksheet.pdf) |  | not published yet |
-| 25 | Electric Flux Density | [PDF](25-electric-flux-density/25-electric-flux-density-worksheet.pdf) |  | not published yet |
-| 26 | Potential in the Field | [PDF](26-potential-in-the-field/26-potential-in-the-field-worksheet.pdf) |  | not published yet |
-| 27 | Capacitance | [PDF](27-capacitance/27-capacitance-worksheet.pdf) | [PDF](27-capacitance/27-capacitance-cheatsheet.pdf) | not published yet |
-| 28 | Induction and Polarisation | [PDF](28-induction-and-polarisation/28-induction-and-polarisation-worksheet.pdf) |  | not published yet |
+| 19 | Coulomb's Law | [PDF](19-coulomb-force/19-coulomb-force-worksheet.pdf) |  | [Watch](https://youtu.be/JeRo1H6R7Oc) |
+| 20 | Charge Distributions | [PDF](20-charge-distributions/20-charge-distributions-worksheet.pdf) |  | [Watch](https://youtu.be/TDOcie_e-9c) |
+| 21 | Integrals in Round Coordinates | [PDF](21-volume-integrals/21-volume-integrals-worksheet.pdf) |  | [Watch](https://youtu.be/-X3zRbRhZZY) |
+| 22 | Fields of Point and Line Charges | [PDF](22-field-of-point-and-line-charge/22-field-of-point-and-line-charge-worksheet.pdf) |  | [Watch](https://youtu.be/5FAr7FQzlZ0) |
+| 23 | Electric Flux and Gauss's Law | [PDF](23-flux-and-gauss-law/23-flux-and-gauss-law-worksheet.pdf) |  | [Watch](https://youtu.be/IlIciRxlPTg) |
+| 24 | Gauss's Law at Work | [PDF](24-gauss-law-applications/24-gauss-law-applications-worksheet.pdf) |  | [Watch](https://youtu.be/k-5yrJ9Uj1Q) |
+| 25 | Electric Flux Density | [PDF](25-electric-flux-density/25-electric-flux-density-worksheet.pdf) |  | [Watch](https://youtu.be/Qcbwk2PvoG4) |
+| 26 | Potential in the Field | [PDF](26-potential-in-the-field/26-potential-in-the-field-worksheet.pdf) |  | [Watch](https://youtu.be/QYV5JVaNuM4) |
+| 27 | Capacitance | [PDF](27-capacitance/27-capacitance-worksheet.pdf) | [PDF](27-capacitance/27-capacitance-cheatsheet.pdf) | [Watch](https://youtu.be/q-SSpS1ENBY) |
+| 28 | Induction and Polarisation | [PDF](28-induction-and-polarisation/28-induction-and-polarisation-worksheet.pdf) |  | [Watch](https://youtu.be/Vj3yjCESI5A) |
 
 ### Part 4: DC circuits (videos 29 to 46)
 
