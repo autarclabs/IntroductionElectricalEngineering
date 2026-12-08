@@ -83,19 +83,19 @@ Rules and formulas at a glance, one or two pages each.
 
 | No. | Video | Worksheet | Cheat sheet | YouTube |
 |-----|-------|-----------|-------------|---------|
-| 29 | The Galvanic Cell | [PDF](29-galvanic-cell/29-galvanic-cell-worksheet.pdf) |  | not published yet |
-| 30 | Voltage and Current Sources | [PDF](30-voltage-and-current-sources/30-voltage-and-current-sources-worksheet.pdf) |  | not published yet |
-| 31 | Ohm's Law | [PDF](31-ohms-law/31-ohms-law-worksheet.pdf) |  | not published yet |
-| 32 | Resistivity | [PDF](32-resistivity/32-resistivity-worksheet.pdf) |  | not published yet |
-| 33 | Temperature and Resistance | [PDF](33-temperature-and-resistance/33-temperature-and-resistance-worksheet.pdf) |  | not published yet |
-| 34 | Ohm's Law in Field Form | [PDF](34-ohms-law-field-form/34-ohms-law-field-form-worksheet.pdf) |  | not published yet |
-| 35 | DC and AC | [PDF](35-dc-and-ac/35-dc-and-ac-worksheet.pdf) |  | not published yet |
-| 36 | A Simple Circuit | [PDF](36-simple-circuit/36-simple-circuit-worksheet.pdf) |  | not published yet |
-| 37 | Resistors in Series | [PDF](37-series-circuit/37-series-circuit-worksheet.pdf) |  | not published yet |
-| 38 | Resistors in Parallel | [PDF](38-parallel-circuit/38-parallel-circuit-worksheet.pdf) |  | not published yet |
-| 39 | Kirchhoff's Laws | [PDF](39-kirchhoffs-laws/39-kirchhoffs-laws-worksheet.pdf) |  | not published yet |
-| 40 | Mixed Resistor Networks | [PDF](40-mixed-networks/40-mixed-networks-worksheet.pdf) | [PDF](40-mixed-networks/40-mixed-networks-cheatsheet.pdf) | not published yet |
-| 41 | Real Sources and Internal Resistance | [PDF](41-real-sources/41-real-sources-worksheet.pdf) |  | not published yet |
+| 29 | The Galvanic Cell | [PDF](29-galvanic-cell/29-galvanic-cell-worksheet.pdf) |  | [Watch](https://youtu.be/jHm4NFlTDSk) |
+| 30 | Voltage and Current Sources | [PDF](30-voltage-and-current-sources/30-voltage-and-current-sources-worksheet.pdf) |  | [Watch](https://youtu.be/4wkBxP6LeWU) |
+| 31 | Ohm's Law | [PDF](31-ohms-law/31-ohms-law-worksheet.pdf) |  | [Watch](https://youtu.be/1icwoxzSl-8) |
+| 32 | Resistivity | [PDF](32-resistivity/32-resistivity-worksheet.pdf) |  | [Watch](https://youtu.be/HH7ZnvNS0I4) |
+| 33 | Temperature and Resistance | [PDF](33-temperature-and-resistance/33-temperature-and-resistance-worksheet.pdf) |  | [Watch](https://youtu.be/FOJixxncu08) |
+| 34 | Ohm's Law in Field Form | [PDF](34-ohms-law-field-form/34-ohms-law-field-form-worksheet.pdf) |  | [Watch](https://youtu.be/-yh-vLJKGu4) |
+| 35 | DC and AC | [PDF](35-dc-and-ac/35-dc-and-ac-worksheet.pdf) |  | [Watch](https://youtu.be/Th2jpP0NuKs) |
+| 36 | A Simple Circuit | [PDF](36-simple-circuit/36-simple-circuit-worksheet.pdf) |  | [Watch](https://youtu.be/i7KD_b_Xcgg) |
+| 37 | Resistors in Series | [PDF](37-series-circuit/37-series-circuit-worksheet.pdf) |  | [Watch](https://youtu.be/zA04_ahUZjc) |
+| 38 | Resistors in Parallel | [PDF](38-parallel-circuit/38-parallel-circuit-worksheet.pdf) |  | [Watch](https://youtu.be/Df5Pz1AW1EY) |
+| 39 | Kirchhoff's Laws | [PDF](39-kirchhoffs-laws/39-kirchhoffs-laws-worksheet.pdf) |  | [Watch](https://youtu.be/uU_Ni2WCYLU) |
+| 40 | Mixed Resistor Networks | [PDF](40-mixed-networks/40-mixed-networks-worksheet.pdf) | [PDF](40-mixed-networks/40-mixed-networks-cheatsheet.pdf) | [Watch](https://youtu.be/27yBawzLld0) |
+| 41 | Real Sources and Internal Resistance | [PDF](41-real-sources/41-real-sources-worksheet.pdf) |  | [Watch](https://youtu.be/nSJ_vzVcCEs) |
 | 42 | Sources in Series and in Parallel | [PDF](42-combining-sources/42-combining-sources-worksheet.pdf) |  | not published yet |
 | 43 | Turning a Voltage Source into a Current Source | [PDF](43-source-transformation/43-source-transformation-worksheet.pdf) |  | not published yet |
 | 44 | Charging a Capacitor | [PDF](44-capacitor-charging/44-capacitor-charging-worksheet.pdf) |  | not published yet |
