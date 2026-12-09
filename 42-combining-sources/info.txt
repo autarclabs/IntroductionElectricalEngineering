@@ -1,0 +1,8 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     42
+Title:     Sources in Series and in Parallel
+YouTube:   not published yet
+Worksheet: 42-combining-sources-worksheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.
