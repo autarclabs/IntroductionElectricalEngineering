@@ -1,0 +1,9 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     45
+Title:     Discharging a Capacitor
+YouTube:   not published yet
+Worksheet: 45-capacitor-discharging-worksheet.pdf
+Cheat sheet: 45-capacitor-discharging-cheatsheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.
