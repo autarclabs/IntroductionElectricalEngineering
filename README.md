@@ -96,11 +96,11 @@ Rules and formulas at a glance, one or two pages each.
 | 39 | Kirchhoff's Laws | [PDF](39-kirchhoffs-laws/39-kirchhoffs-laws-worksheet.pdf) |  | [Watch](https://youtu.be/uU_Ni2WCYLU) |
 | 40 | Mixed Resistor Networks | [PDF](40-mixed-networks/40-mixed-networks-worksheet.pdf) | [PDF](40-mixed-networks/40-mixed-networks-cheatsheet.pdf) | [Watch](https://youtu.be/27yBawzLld0) |
 | 41 | Real Sources and Internal Resistance | [PDF](41-real-sources/41-real-sources-worksheet.pdf) |  | [Watch](https://youtu.be/nSJ_vzVcCEs) |
-| 42 | Sources in Series and in Parallel | [PDF](42-combining-sources/42-combining-sources-worksheet.pdf) |  | not published yet |
-| 43 | Turning a Voltage Source into a Current Source | [PDF](43-source-transformation/43-source-transformation-worksheet.pdf) |  | not published yet |
-| 44 | Charging a Capacitor | [PDF](44-capacitor-charging/44-capacitor-charging-worksheet.pdf) |  | not published yet |
-| 45 | Discharging a Capacitor | [PDF](45-capacitor-discharging/45-capacitor-discharging-worksheet.pdf) | [PDF](45-capacitor-discharging/45-capacitor-discharging-cheatsheet.pdf) | not published yet |
-| 46 | Capacitors in Series and in Parallel | [PDF](46-capacitors-series-parallel/46-capacitors-series-parallel-worksheet.pdf) |  | not published yet |
+| 42 | Sources in Series and in Parallel | [PDF](42-combining-sources/42-combining-sources-worksheet.pdf) |  | [Watch](https://youtu.be/KTGz0kcVCtY) |
+| 43 | Turning a Voltage Source into a Current Source | [PDF](43-source-transformation/43-source-transformation-worksheet.pdf) |  | [Watch](https://youtu.be/NK81y6BG4HU) |
+| 44 | Charging a Capacitor | [PDF](44-capacitor-charging/44-capacitor-charging-worksheet.pdf) |  | [Watch](https://youtu.be/eqhe3XcwE-U) |
+| 45 | Discharging a Capacitor | [PDF](45-capacitor-discharging/45-capacitor-discharging-worksheet.pdf) | [PDF](45-capacitor-discharging/45-capacitor-discharging-cheatsheet.pdf) | [Watch](https://youtu.be/ODcDKs2T4FE) |
+| 46 | Capacitors in Series and in Parallel | [PDF](46-capacitors-series-parallel/46-capacitors-series-parallel-worksheet.pdf) |  | [Watch](https://youtu.be/mMwjWDqQewg) |
 
 ### Part 5: Network analysis (videos 47 to 54)
 
