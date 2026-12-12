@@ -1,0 +1,8 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     51
+Title:     The Node-Potential Method
+YouTube:   not published yet
+Worksheet: 51-node-voltage-method-worksheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.

@@ -1,0 +1,8 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     47
+Title:     The Two-Terminal Method: Thevenin and Norton
+YouTube:   not published yet
+Worksheet: 47-two-terminal-equivalent-worksheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.

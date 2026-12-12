@@ -1,0 +1,8 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     48
+Title:     How Many Equations Does a Network Need?
+YouTube:   not published yet
+Worksheet: 48-mesh-and-node-rules-worksheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.

@@ -1,0 +1,9 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     52
+Title:     Superposition: One Source at a Time
+YouTube:   not published yet
+Worksheet: 52-superposition-worksheet.pdf
+Cheat sheet: 52-superposition-cheatsheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.
