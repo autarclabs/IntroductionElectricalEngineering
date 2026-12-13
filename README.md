@@ -106,14 +106,14 @@ Rules and formulas at a glance, one or two pages each.
 
 | No. | Video | Worksheet | Cheat sheet | YouTube |
 |-----|-------|-----------|-------------|---------|
-| 47 | The Two-Terminal Method: Thevenin and Norton | [PDF](47-two-terminal-equivalent/47-two-terminal-equivalent-worksheet.pdf) |  | not published yet |
-| 48 | How Many Equations Does a Network Need? | [PDF](48-mesh-and-node-rules/48-mesh-and-node-rules-worksheet.pdf) |  | not published yet |
-| 49 | The Branch-Current Method | [PDF](49-branch-current-method/49-branch-current-method-worksheet.pdf) |  | not published yet |
-| 50 | The Mesh-Current Method | [PDF](50-mesh-current-method/50-mesh-current-method-worksheet.pdf) |  | not published yet |
-| 51 | The Node-Potential Method | [PDF](51-node-voltage-method/51-node-voltage-method-worksheet.pdf) |  | not published yet |
-| 52 | Superposition: One Source at a Time | [PDF](52-superposition/52-superposition-worksheet.pdf) | [PDF](52-superposition/52-superposition-cheatsheet.pdf) | not published yet |
-| 53 | Star-Delta Transformation | [PDF](53-star-delta/53-star-delta-worksheet.pdf) |  | not published yet |
-| 54 | The Infinite Ladder Network | [PDF](54-infinite-ladder/54-infinite-ladder-worksheet.pdf) |  | not published yet |
+| 47 | The Two-Terminal Method: Thevenin and Norton | [PDF](47-two-terminal-equivalent/47-two-terminal-equivalent-worksheet.pdf) |  | [Watch](https://youtu.be/15aJ0i1iuOo) |
+| 48 | How Many Equations Does a Network Need? | [PDF](48-mesh-and-node-rules/48-mesh-and-node-rules-worksheet.pdf) |  | [Watch](https://youtu.be/kal0i52py6Y) |
+| 49 | The Branch-Current Method | [PDF](49-branch-current-method/49-branch-current-method-worksheet.pdf) |  | [Watch](https://youtu.be/6AqmhsUCRiQ) |
+| 50 | The Mesh-Current Method | [PDF](50-mesh-current-method/50-mesh-current-method-worksheet.pdf) |  | [Watch](https://youtu.be/3YRdynO16xw) |
+| 51 | The Node-Potential Method | [PDF](51-node-voltage-method/51-node-voltage-method-worksheet.pdf) |  | [Watch](https://youtu.be/EWaT-bGEtV4) |
+| 52 | Superposition: One Source at a Time | [PDF](52-superposition/52-superposition-worksheet.pdf) | [PDF](52-superposition/52-superposition-cheatsheet.pdf) | [Watch](https://youtu.be/NGfHInPXyHM) |
+| 53 | Star-Delta Transformation | [PDF](53-star-delta/53-star-delta-worksheet.pdf) |  | [Watch](https://youtu.be/_Eu72NPTHyI) |
+| 54 | The Infinite Ladder Network | [PDF](54-infinite-ladder/54-infinite-ladder-worksheet.pdf) |  | [Watch](https://youtu.be/7AvFc6n2zPc) |
 
 ### Part 6: Magnetic fields (videos 55 to 69)
 
