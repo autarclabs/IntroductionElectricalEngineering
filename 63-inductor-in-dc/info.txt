@@ -1,0 +1,8 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     63
+Title:     An Inductor in a DC Circuit
+YouTube:   not published yet
+Worksheet: 63-inductor-in-dc-worksheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.

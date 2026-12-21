@@ -1,0 +1,8 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     68
+Title:     The Curl of a Vector Field
+YouTube:   not published yet
+Worksheet: 68-curl-worksheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.
