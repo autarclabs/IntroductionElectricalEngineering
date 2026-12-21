@@ -119,27 +119,27 @@ Rules and formulas at a glance, one or two pages each.
 
 | No. | Video | Worksheet | Cheat sheet | YouTube |
 |-----|-------|-----------|-------------|---------|
-| 55 | The Magnetic Field of a Current-Carrying Wire | [PDF](55-field-of-a-wire/55-field-of-a-wire-worksheet.pdf) |  | not published yet |
-| 56 | The Magnetic Field of a Loop and a Coil | [PDF](56-field-of-a-loop/56-field-of-a-loop-worksheet.pdf) |  | not published yet |
-| 57 | The Cross Product | [PDF](57-cross-product/57-cross-product-worksheet.pdf) |  | not published yet |
-| 58 | Ampère’s Law and Magnetomotive Force | [PDF](58-amperes-law/58-amperes-law-worksheet.pdf) |  | not published yet |
-| 59 | Magnetic Field Strength Inside and Outside a Wire | [PDF](59-magnetic-field-strength/59-magnetic-field-strength-worksheet.pdf) |  | not published yet |
-| 60 | Magnetic Flux, Flux Density and Materials | [PDF](60-magnetic-flux/60-magnetic-flux-worksheet.pdf) |  | not published yet |
-| 61 | The Lorentz Force | [PDF](61-lorentz-force/61-lorentz-force-worksheet.pdf) |  | not published yet |
-| 62 | The Coil and Its Inductance | [PDF](62-inductance/62-inductance-worksheet.pdf) |  | not published yet |
-| 63 | An Inductor in a DC Circuit | [PDF](63-inductor-in-dc/63-inductor-in-dc-worksheet.pdf) |  | not published yet |
-| 64 | Electromagnetic Induction | [PDF](64-induction/64-induction-worksheet.pdf) |  | not published yet |
-| 65 | Energy Stored in a Magnetic Field | [PDF](65-magnetic-energy/65-magnetic-energy-worksheet.pdf) |  | not published yet |
-| 66 | The Magnetic Circuit | [PDF](66-magnetic-circuit/66-magnetic-circuit-worksheet.pdf) | [PDF](66-magnetic-circuit/66-magnetic-circuit-cheatsheet.pdf) | not published yet |
-| 67 | Maxwell’s Equations for Static Fields | [PDF](67-maxwell-static/67-maxwell-static-worksheet.pdf) |  | not published yet |
-| 68 | The Curl of a Vector Field | [PDF](68-curl/68-curl-worksheet.pdf) |  | not published yet |
-| 69 | Maxwell’s Equations in Matter and in Time | [PDF](69-maxwell-full/69-maxwell-full-worksheet.pdf) | [PDF](69-maxwell-full/69-maxwell-full-cheatsheet.pdf) | not published yet |
+| 55 | The Magnetic Field of a Current-Carrying Wire | [PDF](55-field-of-a-wire/55-field-of-a-wire-worksheet.pdf) |  | [Watch](https://youtu.be/K99ak2RevWs) |
+| 56 | The Magnetic Field of a Loop and a Coil | [PDF](56-field-of-a-loop/56-field-of-a-loop-worksheet.pdf) |  | [Watch](https://youtu.be/HgEu2o3ePEw) |
+| 57 | The Cross Product | [PDF](57-cross-product/57-cross-product-worksheet.pdf) |  | [Watch](https://youtu.be/fzX97Ug65XE) |
+| 58 | Ampère’s Law and Magnetomotive Force | [PDF](58-amperes-law/58-amperes-law-worksheet.pdf) |  | [Watch](https://youtu.be/CjnnlA6VDDs) |
+| 59 | Magnetic Field Strength Inside and Outside a Wire | [PDF](59-magnetic-field-strength/59-magnetic-field-strength-worksheet.pdf) |  | [Watch](https://youtu.be/CQ-1d7kJvDM) |
+| 60 | Magnetic Flux, Flux Density and Materials | [PDF](60-magnetic-flux/60-magnetic-flux-worksheet.pdf) |  | [Watch](https://youtu.be/eq-PImFMqiI) |
+| 61 | The Lorentz Force | [PDF](61-lorentz-force/61-lorentz-force-worksheet.pdf) |  | [Watch](https://youtu.be/q9_ibIV3Qfc) |
+| 62 | The Coil and Its Inductance | [PDF](62-inductance/62-inductance-worksheet.pdf) |  | [Watch](https://youtu.be/2kgPicj8b-8) |
+| 63 | An Inductor in a DC Circuit | [PDF](63-inductor-in-dc/63-inductor-in-dc-worksheet.pdf) |  | [Watch](https://youtu.be/eMDq_d7Ydsc) |
+| 64 | Electromagnetic Induction | [PDF](64-induction/64-induction-worksheet.pdf) |  | [Watch](https://youtu.be/izjxZK4iQN8) |
+| 65 | Energy Stored in a Magnetic Field | [PDF](65-magnetic-energy/65-magnetic-energy-worksheet.pdf) |  | [Watch](https://youtu.be/gtrJoazLrto) |
+| 66 | The Magnetic Circuit | [PDF](66-magnetic-circuit/66-magnetic-circuit-worksheet.pdf) | [PDF](66-magnetic-circuit/66-magnetic-circuit-cheatsheet.pdf) | [Watch](https://youtu.be/bdgywXshP4s) |
+| 67 | Maxwell’s Equations for Static Fields | [PDF](67-maxwell-static/67-maxwell-static-worksheet.pdf) |  | [Watch](https://youtu.be/luMTh6nOQHA) |
+| 68 | The Curl of a Vector Field | [PDF](68-curl/68-curl-worksheet.pdf) |  | [Watch](https://youtu.be/Vcl9zZDmHpw) |
+| 69 | Maxwell’s Equations in Matter and in Time | [PDF](69-maxwell-full/69-maxwell-full-worksheet.pdf) | [PDF](69-maxwell-full/69-maxwell-full-cheatsheet.pdf) | [Watch](https://youtu.be/NdoZNqq_G78) |
 
 ### Part 7: AC circuits (videos 70 to 77)
 
 | No. | Video | Worksheet | Cheat sheet | YouTube |
 |-----|-------|-----------|-------------|---------|
-| 70 | Describing an AC Voltage | [PDF](70-ac-quantities/70-ac-quantities-worksheet.pdf) |  | not published yet |
+| 70 | Describing an AC Voltage | [PDF](70-ac-quantities/70-ac-quantities-worksheet.pdf) |  | [Watch](https://youtu.be/ewx_0FDAU-Q) |
 | 71 | Complex Numbers for AC | [PDF](71-complex-numbers/71-complex-numbers-worksheet.pdf) | [PDF](71-complex-numbers/71-complex-numbers-cheatsheet.pdf) | not published yet |
 | 72 | Phasors | [PDF](72-phasors/72-phasors-worksheet.pdf) |  | not published yet |
 | 73 | A Capacitor in an AC Circuit | [PDF](73-capacitor-in-ac/73-capacitor-in-ac-worksheet.pdf) |  | not published yet |
