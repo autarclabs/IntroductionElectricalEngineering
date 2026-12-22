@@ -1,0 +1,9 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     74
+Title:     An Inductor in an AC Circuit
+YouTube:   not published yet
+Worksheet: 74-inductor-in-ac-worksheet.pdf
+Cheat sheet: 74-inductor-in-ac-cheatsheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.
