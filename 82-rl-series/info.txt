@@ -1,0 +1,8 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     82
+Title:     The RL series circuit and AC power
+YouTube:   not published yet
+Worksheet: 82-rl-series-worksheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.

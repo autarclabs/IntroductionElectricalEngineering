@@ -1,0 +1,9 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     85
+Title:     Bode plots
+YouTube:   not published yet
+Worksheet: 85-bode-plots-worksheet.pdf
+Cheat sheet: 85-bode-plots-cheatsheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.
