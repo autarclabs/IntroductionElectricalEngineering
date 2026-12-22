@@ -140,13 +140,13 @@ Rules and formulas at a glance, one or two pages each.
 | No. | Video | Worksheet | Cheat sheet | YouTube |
 |-----|-------|-----------|-------------|---------|
 | 70 | Describing an AC Voltage | [PDF](70-ac-quantities/70-ac-quantities-worksheet.pdf) |  | [Watch](https://youtu.be/ewx_0FDAU-Q) |
-| 71 | Complex Numbers for AC | [PDF](71-complex-numbers/71-complex-numbers-worksheet.pdf) | [PDF](71-complex-numbers/71-complex-numbers-cheatsheet.pdf) | not published yet |
-| 72 | Phasors | [PDF](72-phasors/72-phasors-worksheet.pdf) |  | not published yet |
-| 73 | A Capacitor in an AC Circuit | [PDF](73-capacitor-in-ac/73-capacitor-in-ac-worksheet.pdf) |  | not published yet |
-| 74 | An Inductor in an AC Circuit | [PDF](74-inductor-in-ac/74-inductor-in-ac-worksheet.pdf) | [PDF](74-inductor-in-ac/74-inductor-in-ac-cheatsheet.pdf) | not published yet |
-| 75 | The parallel resonant circuit | [PDF](75-parallel-resonance/75-parallel-resonance-worksheet.pdf) |  | not published yet |
-| 76 | The series resonant circuit | [PDF](76-series-resonance/76-series-resonance-worksheet.pdf) |  | not published yet |
-| 77 | The quality factor of a resonant circuit | [PDF](77-quality-factor/77-quality-factor-worksheet.pdf) | [PDF](77-quality-factor/77-quality-factor-cheatsheet.pdf) | not published yet |
+| 71 | Complex Numbers for AC | [PDF](71-complex-numbers/71-complex-numbers-worksheet.pdf) | [PDF](71-complex-numbers/71-complex-numbers-cheatsheet.pdf) | [Watch](https://youtu.be/NlSCqQMbjK4) |
+| 72 | Phasors | [PDF](72-phasors/72-phasors-worksheet.pdf) |  | [Watch](https://youtu.be/ssOUP7NFbSc) |
+| 73 | A Capacitor in an AC Circuit | [PDF](73-capacitor-in-ac/73-capacitor-in-ac-worksheet.pdf) |  | [Watch](https://youtu.be/R6eInRuPrq0) |
+| 74 | An Inductor in an AC Circuit | [PDF](74-inductor-in-ac/74-inductor-in-ac-worksheet.pdf) | [PDF](74-inductor-in-ac/74-inductor-in-ac-cheatsheet.pdf) | [Watch](https://youtu.be/kUokWSSspKU) |
+| 75 | The parallel resonant circuit | [PDF](75-parallel-resonance/75-parallel-resonance-worksheet.pdf) |  | [Watch](https://youtu.be/HyRIkcCLCyo) |
+| 76 | The series resonant circuit | [PDF](76-series-resonance/76-series-resonance-worksheet.pdf) |  | [Watch](https://youtu.be/xE0gdAiCmfk) |
+| 77 | The quality factor of a resonant circuit | [PDF](77-quality-factor/77-quality-factor-worksheet.pdf) | [PDF](77-quality-factor/77-quality-factor-cheatsheet.pdf) | [Watch](https://youtu.be/Zld44NPEk9g) |
 
 ### Part 8: Filters (videos 78 to 87)
 
