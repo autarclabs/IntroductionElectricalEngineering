@@ -168,11 +168,11 @@ Rules and formulas at a glance, one or two pages each.
 | No. | Video | Worksheet | Cheat sheet | YouTube |
 |-----|-------|-----------|-------------|---------|
 | 88 | Generating AC and three-phase power | [PDF](88-generating-three-phase/88-generating-three-phase-worksheet.pdf) |  | [Watch](https://youtu.be/jNrc-RTEATk) |
-| 89 | Delta connection, balanced load | [PDF](89-delta-balanced/89-delta-balanced-worksheet.pdf) |  | not published yet |
-| 90 | Star connection, balanced load | [PDF](90-star-balanced/90-star-balanced-worksheet.pdf) |  | not published yet |
-| 91 | Line and phase quantities in three-phase systems | [PDF](91-three-phase-relations/91-three-phase-relations-worksheet.pdf) | [PDF](91-three-phase-relations/91-three-phase-relations-cheatsheet.pdf) | not published yet |
-| 92 | Delta connection, unbalanced load | [PDF](92-delta-unbalanced/92-delta-unbalanced-worksheet.pdf) |  | not published yet |
-| 93 | Star connection, unbalanced load and the broken neutral | [PDF](93-star-unbalanced/93-star-unbalanced-worksheet.pdf) |  | not published yet |
+| 89 | Delta connection, balanced load | [PDF](89-delta-balanced/89-delta-balanced-worksheet.pdf) |  | [Watch](https://youtu.be/T26ZeCGFptw) |
+| 90 | Star connection, balanced load | [PDF](90-star-balanced/90-star-balanced-worksheet.pdf) |  | [Watch](https://youtu.be/BWGAzNV4ISY) |
+| 91 | Line and phase quantities in three-phase systems | [PDF](91-three-phase-relations/91-three-phase-relations-worksheet.pdf) | [PDF](91-three-phase-relations/91-three-phase-relations-cheatsheet.pdf) | [Watch](https://youtu.be/KsPGiNq0pTw) |
+| 92 | Delta connection, unbalanced load | [PDF](92-delta-unbalanced/92-delta-unbalanced-worksheet.pdf) |  | [Watch](https://youtu.be/klobvMDH7R8) |
+| 93 | Star connection, unbalanced load and the broken neutral | [PDF](93-star-unbalanced/93-star-unbalanced-worksheet.pdf) |  | [Watch](https://youtu.be/DCX03gXzkx4) |
 
 ## Found a mistake?
 
