@@ -152,22 +152,22 @@ Rules and formulas at a glance, one or two pages each.
 
 | No. | Video | Worksheet | Cheat sheet | YouTube |
 |-----|-------|-----------|-------------|---------|
-| 78 | The RC series circuit and AC power | [PDF](78-rc-series/78-rc-series-worksheet.pdf) |  | not published yet |
-| 79 | The RC high-pass filter | [PDF](79-rc-high-pass/79-rc-high-pass-worksheet.pdf) |  | not published yet |
-| 80 | The RC low-pass filter | [PDF](80-rc-low-pass/80-rc-low-pass-worksheet.pdf) |  | not published yet |
-| 81 | The RC parallel circuit | [PDF](81-rc-parallel/81-rc-parallel-worksheet.pdf) |  | not published yet |
-| 82 | The RL series circuit and AC power | [PDF](82-rl-series/82-rl-series-worksheet.pdf) |  | not published yet |
-| 83 | RL high-pass and low-pass filters | [PDF](83-rl-high-and-low-pass/83-rl-high-and-low-pass-worksheet.pdf) |  | not published yet |
-| 84 | The RL parallel circuit and power-factor correction | [PDF](84-rl-parallel/84-rl-parallel-worksheet.pdf) |  | not published yet |
-| 85 | Bode plots | [PDF](85-bode-plots/85-bode-plots-worksheet.pdf) | [PDF](85-bode-plots/85-bode-plots-cheatsheet.pdf) | not published yet |
-| 86 | Locus plots | [PDF](86-locus-plots/86-locus-plots-worksheet.pdf) |  | not published yet |
-| 87 | Higher-order filters | [PDF](87-higher-order-filters/87-higher-order-filters-worksheet.pdf) |  | not published yet |
+| 78 | The RC series circuit and AC power | [PDF](78-rc-series/78-rc-series-worksheet.pdf) |  | [Watch](https://youtu.be/3KPHJAn7qMQ) |
+| 79 | The RC high-pass filter | [PDF](79-rc-high-pass/79-rc-high-pass-worksheet.pdf) |  | [Watch](https://youtu.be/DVh2UhkZ8Kg) |
+| 80 | The RC low-pass filter | [PDF](80-rc-low-pass/80-rc-low-pass-worksheet.pdf) |  | [Watch](https://youtu.be/-m6cEI5aHBs) |
+| 81 | The RC parallel circuit | [PDF](81-rc-parallel/81-rc-parallel-worksheet.pdf) |  | [Watch](https://youtu.be/tCi4dLHLQmE) |
+| 82 | The RL series circuit and AC power | [PDF](82-rl-series/82-rl-series-worksheet.pdf) |  | [Watch](https://youtu.be/Fr4B34Kac0I) |
+| 83 | RL high-pass and low-pass filters | [PDF](83-rl-high-and-low-pass/83-rl-high-and-low-pass-worksheet.pdf) |  | [Watch](https://youtu.be/gBUQjFkpXAU) |
+| 84 | The RL parallel circuit and power-factor correction | [PDF](84-rl-parallel/84-rl-parallel-worksheet.pdf) |  | [Watch](https://youtu.be/kWUWhLpIacY) |
+| 85 | Bode plots | [PDF](85-bode-plots/85-bode-plots-worksheet.pdf) | [PDF](85-bode-plots/85-bode-plots-cheatsheet.pdf) | [Watch](https://youtu.be/YtQJt1laeHo) |
+| 86 | Locus plots | [PDF](86-locus-plots/86-locus-plots-worksheet.pdf) |  | [Watch](https://youtu.be/xZfVPivHHUM) |
+| 87 | Higher-order filters | [PDF](87-higher-order-filters/87-higher-order-filters-worksheet.pdf) |  | [Watch](https://youtu.be/hJDJJ_aDg7k) |
 
 ### Part 9: Three-phase power (videos 88 to 93)
 
 | No. | Video | Worksheet | Cheat sheet | YouTube |
 |-----|-------|-----------|-------------|---------|
-| 88 | Generating AC and three-phase power | [PDF](88-generating-three-phase/88-generating-three-phase-worksheet.pdf) |  | not published yet |
+| 88 | Generating AC and three-phase power | [PDF](88-generating-three-phase/88-generating-three-phase-worksheet.pdf) |  | [Watch](https://youtu.be/jNrc-RTEATk) |
 | 89 | Delta connection, balanced load | [PDF](89-delta-balanced/89-delta-balanced-worksheet.pdf) |  | not published yet |
 | 90 | Star connection, balanced load | [PDF](90-star-balanced/90-star-balanced-worksheet.pdf) |  | not published yet |
 | 91 | Line and phase quantities in three-phase systems | [PDF](91-three-phase-relations/91-three-phase-relations-worksheet.pdf) | [PDF](91-three-phase-relations/91-three-phase-relations-cheatsheet.pdf) | not published yet |
