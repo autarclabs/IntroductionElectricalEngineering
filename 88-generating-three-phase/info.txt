@@ -1,0 +1,8 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     88
+Title:     Generating AC and three-phase power
+YouTube:   not published yet
+Worksheet: 88-generating-three-phase-worksheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.

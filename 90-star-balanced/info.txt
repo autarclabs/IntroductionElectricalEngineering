@@ -1,0 +1,8 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     90
+Title:     Star connection, balanced load
+YouTube:   not published yet
+Worksheet: 90-star-balanced-worksheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.

@@ -1,0 +1,9 @@
+Introduction to Electrical Engineering (AUTARC LABS)
+
+Video:     91
+Title:     Line and phase quantities in three-phase systems
+YouTube:   not published yet
+Worksheet: 91-three-phase-relations-worksheet.pdf
+Cheat sheet: 91-three-phase-relations-cheatsheet.pdf
+
+The worksheet belongs to this video. It contains the tasks and step-by-step solutions.
